@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <h1 id="name"></h1>
+    <h1 id="age"></h1>
+    <h1 id="isStudent"></h1>
+    <script>
+        var name = "My name is Nilesh . I study in class 6 'D' in Kerela Public School in Kadma."
+        var age = 11
+        var isStudent = true
+        document.getElementById("name").innerHTML = name
+        document.getElementById("age").innerHTML = age
+        document.getElementById("isStudent").innerHTML = isStudent
+
+    </script>
+    <h1 id="sum"></h1>
+    <h1 id="difference"></h1>
+    <h1 id="product"></h1>
+    <h1 id="quotient"></h1>
+    <script>
+        // operators +-/* //
+        var a = 10
+        var b = 5
+        var sum = a + b
+
+        document.getElementById("sum").innerHTML = "The sum of " + a + " and " + b + " is " + sum
+         console.log(sum)
+
+        var c = 14
+        var d = 5
+        var difference = c - d
+
+        document.getElementById("difference").innerHTML = "The difference of " + c + " and " + d + " is " + difference
+
+        var e = 24
+        var f = 67
+        var product = e * f
+
+        document.getElementById("product").innerHTML = "The product of " + e + " and " + f + " is " + product
+
+        var g = 56
+        var h = 8
+        var quotient = 56 / 8
+
+        document.getElementById("quotient").innerHTML = "The quotient of " + g + " and " + h + " is " + quotient
+
+    </script>
+</body>
+
+</html>
